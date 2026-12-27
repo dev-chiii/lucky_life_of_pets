@@ -18,6 +18,7 @@ prev_answer = ""
 
 # general screen setup
 s = turtle.Screen()
+s.setup(width=1100, height=700, starty=20)
 screen_edge_w = (s.window_width() // 2) - 100
 screen_edge_h = (s.window_height() // 2) - 100
 s.bgcolor("grey")
@@ -231,6 +232,7 @@ def display_story(o2, o9):
         text.goto(x_pos[i], -55)
         text.write(choices[i], align="center", font=("Arial", 20, "bold")) 
 
+    bring_to_front()
     s.update()
     turtle.tracer(True)
 
