@@ -1,0 +1,27 @@
+<<<ROUND 1>>>
+Donkey is roaming the forest in search of ___
+1:food; 2:money; 3:diamond;
+Finding ---, you begin to ___
+1:cry; 2:dance; 3:play;
+After ---ing, you realize that it was ___
+1:pear; 2:stone; 3:poop;
+
+
+<<<ROUND 2>>>
+Donkey is just finished with his ___
+1:sports; 2:fast; 3:yoga;
+After ---, you walk to the ___
+1:park; 2:pool; 3:parlour;
+While in the ---, you see  ___
+1:Deku; 2:Lemillion; 3:Bakugo;
+
+
+<<<ROUND 3>>>
+Donkey loves to ___
+1:splurge; 2:work; 3:code;
+But before ---ing, you always ___
+1:doomscroll; 2:sleep; 3:eat;
+After ---ing, you then do more of ___
+1:design; 2:write; 3:sing;
+Because, if you ---, then life will be ___
+1:beautiful; 2:sad; 3:crazy;

@@ -1,0 +1,27 @@
+<<<ROUND 1>>>
+Stitch is tearing up the beach for ___
+1:coffee; 2:surfboards; 3:snacks;
+Finding ---, you immediately ___
+1:howl; 2:spin; 3:chomp;
+After ---ing, you realize it is ___
+1:plastic; 2:spicy; 3:broken;
+
+
+<<<ROUND 2>>>
+Stitch just finished building a ___
+1:rocket; 2:sandcastle; 3:trap;
+Next to the ---, you run to the ___
+1:ocean; 2:kitchen; 3:jungle;
+At the ---, you wave at ___
+1:Lilo; 2:Nani; 3:Jumba;
+
+
+<<<ROUND 3>>>
+Stitch loves to ___
+1:surf; 2:jam; 3:crash;
+Before ---ing, you always ___
+1:snarl; 2:blink; 3:cheer;
+After ---ing, you start to ___
+1:paint; 2:cook; 3:sing;
+Because if you ---, ohana stays ___
+1:happy; 2:chaotic; 3:strong;

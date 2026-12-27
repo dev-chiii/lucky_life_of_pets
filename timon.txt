@@ -1,0 +1,27 @@
+<<<ROUND 1>>>
+Timon is digging under logs for ___
+1:grubs; 2:beetles; 3:worms;
+Finding ---, you start to ___
+1:drool; 2:cheer; 3:stomp;
+After ---ing, you realize it was ___
+1:mud; 2:bark; 3:grass;
+
+
+<<<ROUND 2>>>
+Timon just finished taking a ___
+1:nap; 2:bath; 3:stroll;
+After the ---, you head to the ___
+1:oasis; 2:waterfall; 3:rock;
+Near the ---, you spot ___
+1:Pumbaa; 2:Simba; 3:Rafiki;
+
+
+<<<ROUND 3>>>
+Timon loves to ___
+1:lounge; 2:brag; 3:feast;
+Before ---ing, you always ___
+1:yawn; 2:stretch; 3:giggle;
+After ---ing, you start to ___
+1:hum; 2:dream; 3:chat;
+Because if you ---, life is ___
+1:carefree; 2:chill; 3:golden;

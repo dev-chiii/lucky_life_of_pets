@@ -1,0 +1,27 @@
+<<<ROUND 1>>>
+Abu is sneaking through the market for ___
+1:apples; 2:rubies; 3:gold;
+Grabbing the ---, you start to ___
+1:sprint; 2:laugh; 3:jump;
+While ---ing, you accidentally drop ___
+1:bread; 2:coins; 3:sand;
+
+
+<<<ROUND 2>>>
+Abu just finished climbing a ___
+1:roof; 2:tower; 3:tree;
+From the ---, you spot a ___
+1:carpet; 2:camel; 3:palace;
+Inside the ---, you bump into ___
+1:Aladdin; 2:Genie; 3:Jafar;
+
+
+<<<ROUND 3>>>
+Abu really wants to ___
+1:nap; 2:feast; 3:climb;
+Before ---ing, you always ___
+1:stretch; 2:snack; 3:grin;
+After ---ing, you decide to ___
+1:explore; 2:wander; 3:chill;
+Because if you ---, the day feels ___
+1:lucky; 2:wild; 3:sweet;

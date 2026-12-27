@@ -1,0 +1,27 @@
+<<<ROUND 1>>>
+Sebastian is searching the reef for ___
+1:pearls; 2:shells; 3:kelp;
+Spotting ---, you begin to ___
+1:march; 2:hum; 3:clap;
+After ---ing, you notice it was ___
+1:fake; 2:slimy; 3:tiny;
+
+
+<<<ROUND 2>>>
+Sebastian just finished conducting a ___
+1:choir; 2:band; 3:show;
+After the ---, you swim to the ___
+1:lagoon; 2:grotto; 3:ship;
+Inside the ---, you run into ___
+1:Ariel; 2:Flounder; 3:Triton;
+
+
+<<<ROUND 3>>>
+Sebastian prefers to ___
+1:relax; 2:conduct; 3:float;
+Before ---ing, you always ___
+1:sigh; 2:warm-up; 3:scold;
+After ---ing, you love to ___
+1:boogie; 2:drum; 3:sing;
+Because if you ---, the sea is ___
+1:magical; 2:loud; 3:lively;

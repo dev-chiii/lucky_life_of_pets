@@ -1,0 +1,12 @@
+-This game was created using Python's Turtle graphics module
+and the random module.
+-It was inspired by my favorite cartoon animal characters, most of
+which are from Disney which falls under Digital nostalgia and retro technology.
+-The program contains approximately 550 lines of code;
+    Uses more than 10 turtles
+    Reads multiple files
+    And defines and calls multiple functions and built in methods
+    has some animations
+    contains multiple loops and condition statements 
+    has multiple event driven components
+    and, it is not a standard game.

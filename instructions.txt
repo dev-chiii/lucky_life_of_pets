@@ -1,0 +1,11 @@
+How to play:
+-To start, select a character from the play screen 
+
+-Read the story on the screen and select the option of what you think will happen next
+
+-For round 1, to advance to the next round, you need to get 2 out of 3 guesses correctly
+
+-For round 2, to advance to the next round you also need to get 2 out of 3.
+If you fail, you start from level 1
+
+-For round 3, to win the game you need to get 3 out of 4.
